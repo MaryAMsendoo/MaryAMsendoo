@@ -12,7 +12,7 @@ I build production web applications in TypeScript, mostly fintech, cryptocurrenc
 |---|---|---|
 | **Attractions by Vera**<br>E-commerce platform | Led the full-stack build and production launch: Paystack payments, webhooks and refunds, a role-based admin system, two-step login, 300+ automated tests and GitHub Actions CI | [attractionsbyvera.com](https://attractionsbyvera.com) |
 | **Fastest Exchange**<br>Currency exchange app | Built the multi-step exchange flow, the receiving and delivery details, SEO improvements and REST API integrations | [app.fastest.exchange](https://app.fastest.exchange) |
-| **Inqoins**<br>Crypto trading platform | Built the frontend from scratch, without design files, using React, TypeScript and Tailwind CSS | [inqoins.com](https://inqoins.com) |
+| **Inqoins**<br>Crypto trading platform | Built the frontend from scratch, without design files, using React, TypeScript and Tailwind CSS | [inqoins.vercel.app](https://inqoins.vercel.app) |
 | **TM Artisan**<br>Furniture maker's site | Turned a static website into a full-stack Next.js app with PostgreSQL and Drizzle, an admin dashboard, Cloudinary uploads and secure admin login | [tm-artisan.vercel.app](https://tm-artisan.vercel.app) |
 | **Chowbuddy**<br>Food delivery platform | Led the vendor dashboard and built its menu management module | [chowbuddy.ng](https://chowbuddy.ng) |
 | **Citizens Voices International**<br>Nonprofit website | Built a server-rendered site with SEO metadata and generated social sharing cards | [cvi-nu.vercel.app](https://cvi-nu.vercel.app) |
