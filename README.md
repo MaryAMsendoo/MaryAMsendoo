@@ -8,14 +8,14 @@ I build production web applications in TypeScript, mostly fintech, cryptocurrenc
 
 ## Featured work
 
-| Project | What I did | Links |
+| Project | What I did | Live site |
 |---|---|---|
-| **Attractions by Vera**<br>E-commerce platform | Led the full-stack build and production launch: Paystack payments, webhooks and refunds, a role-based admin system, two-step login, 300+ automated tests and GitHub Actions CI | [Live](https://attractionsbyvera.com) · [Code](https://github.com/MaryAMsendoo/abv) |
-| **Fastest Exchange**<br>Currency exchange app | Built the multi-step exchange flow, the receiving and delivery details, SEO improvements and REST API integrations | [Live](https://app.fastest.exchange) · [Code](https://github.com/MaryAMsendoo/Fastest-exchange) |
-| **Inqoins**<br>Crypto trading platform | Built the frontend from scratch, without design files, using React, TypeScript and Tailwind CSS | [Live](https://inqoins.com) · [Code](https://github.com/MaryAMsendoo/Inqoins) |
-| **TM Artisan**<br>Furniture maker's site | Turned a static website into a full-stack Next.js app with PostgreSQL and Drizzle, an admin dashboard, Cloudinary uploads and secure admin login | [Live](https://tm-artisan.vercel.app) · [Code](https://github.com/MaryAMsendoo/tm) |
-| **Chowbuddy**<br>Food delivery platform | Led the vendor dashboard and built its menu management module | [Live](https://chowbuddy.ng) |
-| **Citizens Voices International**<br>Nonprofit website | Built a server-rendered site with SEO metadata and generated social sharing cards | [Live](https://cvi-nu.vercel.app) · [Code](https://github.com/MaryAMsendoo/cvi) |
+| **Attractions by Vera**<br>E-commerce platform | Led the full-stack build and production launch: Paystack payments, webhooks and refunds, a role-based admin system, two-step login, 300+ automated tests and GitHub Actions CI | [attractionsbyvera.com](https://attractionsbyvera.com) |
+| **Fastest Exchange**<br>Currency exchange app | Built the multi-step exchange flow, the receiving and delivery details, SEO improvements and REST API integrations | [app.fastest.exchange](https://app.fastest.exchange) |
+| **Inqoins**<br>Crypto trading platform | Built the frontend from scratch, without design files, using React, TypeScript and Tailwind CSS | [inqoins.com](https://inqoins.com) |
+| **TM Artisan**<br>Furniture maker's site | Turned a static website into a full-stack Next.js app with PostgreSQL and Drizzle, an admin dashboard, Cloudinary uploads and secure admin login | [tm-artisan.vercel.app](https://tm-artisan.vercel.app) |
+| **Chowbuddy**<br>Food delivery platform | Led the vendor dashboard and built its menu management module | [chowbuddy.ng](https://chowbuddy.ng) |
+| **Citizens Voices International**<br>Nonprofit website | Built a server-rendered site with SEO metadata and generated social sharing cards | [cvi-nu.vercel.app](https://cvi-nu.vercel.app) |
 
 ## Tech stack
 
